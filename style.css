@@ -1,0 +1,228 @@
+header{
+    background-image: url("headerbg.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    color: white;
+    margin-top: 0%;
+    margin-bottom: 0%;
+}
+
+body {
+    background-image: url(bodybg.png);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    align-items: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    align-content: center;
+}
+
+section {
+    border-color: black;
+    border-style: solid;
+    border-radius: 10px;
+    margin: 10px;
+    background-color: rgba(245, 245, 220, 0.568);
+    padding: 5px;
+    padding-top: 0px;
+}
+
+nav {
+    background-color: rgb(26, 2, 54);
+    display: flex;
+    justify-content: space-evenly;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+img {
+    justify-content: center; 
+    align-items: center;
+    width: 300px;
+}
+
+table {
+    border-color: black;
+    border-collapse: collapse;
+    margin: auto;
+    align-self: center;
+    height: 150px;
+}
+
+input, textarea, select, button {
+    border-radius: 5px;
+    box-shadow: 20px;
+    border-style: outset;
+    padding: 7px;
+}
+
+.submit {
+    background-color: rgb(57, 127, 233);
+    border-color: rgb(57, 127, 233);
+    color: white;
+}
+ 
+div {
+    display: flex;
+    justify-content: center;
+    margin-right: 100px;
+    margin-left: 100px;
+}
+
+main {
+    flex: 3;
+}
+
+aside {
+    flex: 1;
+}
+
+.gamelink, .formlink {
+    color: black;
+    text-decoration: underline;
+}
+
+h4, h2, h3, h1 {
+    text-align: center;
+    margin: 5px;
+}
+
+.readMore {
+    border-color: black;
+    border-radius: 5px;
+    color: rgb(0, 0, 0);
+    padding: 3px;
+    box-shadow: inset;
+    text-decoration: underline;
+}
+
+.listAtPicDivision {
+    display: flex;
+    margin: auto;
+}
+
+.favoritehero, ul {
+    flex: 2;
+}
+
+.aboutgamemain{
+    max-width: 1000px;
+    width: 100%;
+    justify-self: center;
+}
+
+.gametipsmain {
+    max-width: 500px;
+    width: 100%;
+    justify-self: center;
+}
+
+.myheroesmain {
+    display: flex;
+    justify-content: space-around; /* equal spacing */
+    align-items: flex-start;
+    flex-wrap: wrap; /* para responsive sa maliit na screen */
+    gap: 20px; /* space sa pagitan ng cards */
+}
+
+.myheroesmain section, article {
+    flex: 1 1 150px; /* lahat pantay ang laki, minimum 200px */
+    max-width: 250px; /* limit para hindi lumaki sobra */
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    gap: 5px;
+    color: white;
+}
+
+.herodescription {
+    line-height: 1.4;
+}
+
+.heropic {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.lylia {
+    background-color: rgba(51, 2, 35, 0.644);
+    border-color: rgba(44, 2, 30, 0.849);
+    margin-top: 10px;
+}
+
+.angela {
+    background-color: rgba(206, 41, 170, 0.466);    
+    margin-top: 10px;
+}
+
+.valir {
+    background-color: rgba(226, 157, 9, 0.521);
+    margin-top: 10px;
+}
+
+.aurora {
+    background-color: rgba(9, 103, 226, 0.39);    
+    margin-top: 10px;
+}
+
+.nana {
+    background-color: rgba(103, 9, 226, 0.308);    
+    margin-top: 10px;
+}
+
+.kimmy {
+    background-color: rgba(226, 16, 9, 0.39);    
+    margin-top: 10px;
+}
+
+.gametable {
+    background-color: rgba(231, 241, 248, 0.39);
+    border-color: rgba(231, 241, 248, 0.39);
+}
+
+thead {
+    background-color: rgb(7, 68, 126);
+    color: white;
+}
+tbody {
+    background-color: rgba(78, 184, 255, 0.486);
+    color: rgb(0, 0, 0);
+    border-color: rgb(0, 0, 0);
+}
+
+.gamerroles {
+    background-color: rgba(243, 243, 243, 0.411);
+    background-repeat: no-repeat;
+    color: rgb(12, 12, 12);
+    border-color: rgb(245, 245, 220, 0.247);
+}
+
+form {
+    max-width: 500px;
+    width: 100%;
+    justify-self: center;
+    background-color: rgba(0, 0, 0, 0.37);
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+}
+
+footer {
+    background-image: url(footerbg.png);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 5px;
+    display: flex;
+    gap: 20px;
+    justify-content: space-evenly;
+    margin-top: 10px;
+}

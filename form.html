@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>GAMING PROFILE</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <center>
+                <h1>GAMING PROFILE</h1>
+                <h2>nxnsai</h2>
+            </center>
+        </header>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="aboutGame.html">About Game</a>
+            <a href="gameTips.html">Tips</a>
+            <a href="myHeroes.html">Favorite Hero</a>
+        </nav>
+
+        <main>
+            <h2>SQUAD RECRUITMENT FORM</h2>
+                <form>
+                    <ol>
+                        <li><b><label for="gamerName">Player name:</label></b></li>
+                        <input type="text" name="gamerName" placeholder="Surname, Firstname" required><br><br>
+
+                        <li><b><label for="gamerIGN">IGN:</label></b></li>
+                        <input type="text" name="gamerIGN" placeholder="ex. P 4 k B 3 T" required><br><br>
+
+                        <!--RADIOBUTTON-->
+                        <li><b><label for="gamerRole">Main Role:</label></b></li>
+                        <input type="radio" name="gamerRole" value="marksman">Marksman<br>
+                        <input type="radio" name="gamerRole" value="tank">Tank<br>
+                        <input type="radio" name="gamerRole" value="mage">Mage<br>
+                        <input type="radio" name="gamerRole" value="assasin">Assasin<br>
+                        <input type="radio" name="gamerRole" value="support">Support<br>
+                        <input type="radio" name="gamerRole" value="fighter">Fighter<br><br>
+
+                        <!--CHECKBOX-->
+                        <li><b><label for="lanesPlayed">What lanes you can play? (You can choose more than 1.)</label></b></li>
+                        <input type="checkbox" name="lanesPlayed" value="goldlane">Gold Lane<br>
+                        <input type="checkbox" name="lanesPlayed" value="jungle">Jungle<br>
+                        <input type="checkbox" name="lanesPlayed" value="midlane">Mid Lane<br>
+                        <input type="checkbox" name="lanesPlayed" value="explane">Exp Lane<br>
+                        <input type="checkbox" name="lanesPlayed" value="roam">Roam<br><br>
+
+                        <!--DROPDOWN-->
+                        <li><b><label for="rank">Highest Rank Obtained:</label></b></li>
+                        <select name="rank">
+                            <option value="">Select Rank</option>
+                            <option value="warrior">Warrior</option>
+                            <option value="warrior">Elite</option>
+                            <option value="warrior">Master</option>
+                            <option value="warrior">Grandmaster</option>
+                            <option value="warrior">Epic</option>
+                            <option value="warrior">Legend</option>
+                            <option value="warrior">Mythic</option>
+                            <option value="warrior">Mythical Honor</option>
+                            <option value="warrior">Mythical Glory</option>
+                            <option value="warrior">Mythical Immortal</option>
+                        </select><br><br>
+                        
+                        <!--TEXTAREA-->
+                        <li><b><label for="whyJoin">Why do you want to join our squad?</label></b></li>
+                        <textarea name="whyJoin" rows="4" cols="50" placeholder="Put your reason here."></textarea>
+                    </ol>
+
+                    <!--BUTTON-->
+                    <center>
+                        <button class="submit" type="submit">Submit</button>
+                        <button type="reset">Reset</button>
+                    </center>
+                </form>            
+        </main>
+        <footer>
+            <p>Thank you for visiting my profile!</p>
+            <p>&copy; 2026 Krysxainna. All Rights Reserved.</p>
+        </footer>
+    </body>
+</html>    
